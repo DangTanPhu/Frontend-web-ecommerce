@@ -1,0 +1,159 @@
+/* ===========================================
+    CONTAINER CHUNG
+=========================================== */
+.header-container {
+    width: 100%;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ===========================================
+    LINE 1 — TOP BAR
+=========================================== */
+.header-top {
+    background: red;
+    color: #fff;
+    padding: 6px 28px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.header-top .top-left {
+    margin-left: 100px;
+}
+
+.header-top .top-right {
+    margin-right: 100px;
+}
+
+
+/* ===========================================
+    LINE 2 — LOGO + SEARCH + CART + USER
+=========================================== */
+.header-cen {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 24px;
+    background: #fff;
+}
+
+.header-left .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+    margin-left: 100px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-right: 100px;
+}
+
+/* Search */
+.search-box {
+    width: 260px;
+    height: 38px;
+}
+
+/* CART ICON */
+.cart-icon {
+    position: relative;
+    font-size: 22px;
+    cursor: pointer;
+    color: #333;
+}
+
+.cart-icon:hover {
+    color: #1890ff;
+}
+
+.cart-count {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: #ff4d4f;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    padding: 6px 14px;
+    border: 1px solid #1890ff;
+    border-radius: 20px;
+    color: #1890ff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.login-btn:hover {
+    background-color: #1890ff;
+    color: #fff;
+}
+
+/* USER DROPDOWN */
+.user-dropdown {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 6px;
+}
+
+.username {
+    font-weight: 500;
+    color: #333;
+}
+
+.user-dropdown:hover .username {
+    color: #1890ff;
+}
+
+
+/* ===========================================
+    LINE 3 — MENU NAVIGATION
+=========================================== */
+.header-bottom {
+    background: #003975;
+    display: flex;
+    justify-content: center;
+    padding: 6px 0;
+}
+
+/* NAV MENU */
+.top-menu {
+    display: flex;
+    gap: 40px;
+}
+
+/* MENU LINK */
+.menu-link {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 6px 4px;
+    transition: 0.2s;
+}
+
+/* Hover */
+.menu-link:hover {
+    color: #ff4d4d;
+}
+
+/* Active */
+.menu-link.active {
+    color: #ff4d4d;
+    font-weight: 600;
+}

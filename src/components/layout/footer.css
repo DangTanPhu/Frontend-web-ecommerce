@@ -1,0 +1,169 @@
+.footer {
+  background: #f7f7f7;
+  color: black;
+  padding: 60px 0;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+ 
+}
+
+.brand-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.brand-sub {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.brand-desc {
+  font-size: 14px;
+  margin: 16px 0;
+  opacity: 0.75;
+  max-width: 350px;
+}
+
+/* Social */
+.footer-social {
+  display: flex;
+  gap: 10px;
+}
+
+.social-btn {
+  background: rgba(255,255,255,0.1);
+  padding: 8px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.social-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.social-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Grid */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.footer-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.footer-grid ul li {
+  margin: 6px 0;
+  list-style: none;
+}
+
+.footer-grid ul li a {
+  color: #334862;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.footer-grid ul li a:hover {
+  color: black;
+}
+
+/* Signup */
+.signup-desc {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.signup-form {
+  display: flex;
+  gap: 8px;
+}
+
+.signup-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: black;
+}
+
+.signup-form button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signup-form button:hover {
+  background: #4f46e5;
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin-top: 0px;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bottom-links {
+  display: flex;
+  gap: 14px;
+}
+
+.bottom-links a {
+  color: black;
+  font-size: 14px;
+}
+
+.bottom-links a:hover {
+  color: black;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
