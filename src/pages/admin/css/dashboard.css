@@ -1,0 +1,78 @@
+.dashboard-container {
+  padding: 30px;
+  background: #f0f2f5;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.dashboard-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* THỐNG KÊ */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  padding: 28px 20px;
+  border-radius: 18px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.stat-card h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+/* Gradient color */
+.blue { background: linear-gradient(135deg, #1677ff, #4096ff); }
+.green { background: linear-gradient(135deg, #52c41a, #73d13d); }
+.orange { background: linear-gradient(135deg, #fa8c16, #ffa940); }
+.red { background: linear-gradient(135deg, #ff4d4f, #ff7875); }
+
+/* BIỂU ĐỒ */
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px,1fr));
+  gap: 25px;
+}
+
+.chart-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.chart-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.chart-box h3 {
+  font-size: 17px;
+  margin-bottom: 16px;
+  color: #333;
+}

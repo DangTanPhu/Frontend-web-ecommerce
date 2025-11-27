@@ -19,13 +19,13 @@
 .brand-icon {
   width: 48px;
   height: 48px;
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
   font-weight: bold;
- 
+
 }
 
 .brand-title {
@@ -52,14 +52,14 @@
 }
 
 .social-btn {
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   padding: 8px;
   border-radius: 6px;
   transition: 0.2s;
 }
 
 .social-btn:hover {
-  background: rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .social-btn svg {
@@ -79,6 +79,7 @@
   font-size: 15px;
   font-weight: 600;
   margin-bottom: 10px;
+
 }
 
 .footer-grid ul li {
@@ -113,7 +114,7 @@
   padding: 10px;
   border-radius: 6px;
   border: none;
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   color: black;
 }
 
@@ -133,9 +134,9 @@
 
 /* Bottom */
 .footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
   margin-top: 0px;
-  padding-top: 10px;
+  /* padding-top: 10px; */
   display: flex;
   flex-direction: column;
   gap: 14px;

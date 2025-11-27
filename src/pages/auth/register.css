@@ -1,0 +1,70 @@
+.register-page {
+  background: white;
+  min-height: 100vh;
+}
+
+/* Căn giữa */
+.register-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 15px;
+}
+
+/* Card */
+.register-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 30px 28px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Title */
+.register-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.register-subtitle {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+/* Input */
+.register-card .ant-input,
+.register-card .ant-input-password {
+  height: 40px;
+  border-radius: 8px;
+}
+
+.register-card .ant-form-item-label > label {
+  font-weight: 500;
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  margin-top: 10px;
+  height: 42px;
+  border-radius: 999px;
+  font-weight: bold;
+  background: blue;
+  border: none;
+}
+
+/* Footer */
+.register-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-footer a {
+  color: #1890ff;
+  font-weight: 600;
+}

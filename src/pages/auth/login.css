@@ -1,0 +1,45 @@
+.login-box {
+    background: #fff;
+    border-radius: 14px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 500px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Tiêu đề */
+.login-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.login-subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+/* Button */
+
+.login-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Footer */
+.login-footer {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.login-footer a {
+    color: #1890ff;
+    font-weight: 600;
+}

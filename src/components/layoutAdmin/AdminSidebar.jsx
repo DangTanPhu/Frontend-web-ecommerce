@@ -36,14 +36,14 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       label: "Sản phẩm",
       children: [
         { key: "products-list", label: "Danh sách sản phẩm" },
-        { key: "product-variants", label: "Product Variants" },
-        { key: "product-variant-values", label: "Variant Values" },
-        { key: "product-variant-images", label: "Product Variant Images" },
-        { key: "product-images", label: "Product Images" },
-        { key: "product-categories", label: "Product - Category mapping" },
-        { key: "product-promotions", label: "Product - Promotions mapping" },
-        { key: "supplier-products", label: "Supplier Products (cost/leadtime)" },
-        { key: "inventory-records", label: "Inventory Records" },
+        { key: "product-variants", label: "Biến thể sản phẩm" },
+        { key: "product-variant-values", label: "Giá trị biến thể" },
+        { key: "product-variant-images", label: "Biến thể hình ảnh sản phẩm" },
+        { key: "product-images", label: "Hình ảnh sản phẩm" },
+        { key: "product-categories", label: "Thể loại sản phẩm mapping" },
+        { key: "product-promotions", label: "Khuyến mãi sản phẩm mapping" },
+        { key: "supplier-products", label: "Nhà cung cấp sản phẩm (cost/leadtime)" },
+        { key: "inventory-records", label: "Tồn kho" },
       ],
     },
 
@@ -53,7 +53,7 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       label: "Đơn hàng",
       children: [
         { key: "orders-list", label: "Danh sách Orders" },
-        { key: "order-details", label: "Order Details" },
+        { key: "order-details", label: "Chi tiết Orders" },
         { key: "payment-records", label: "Payment / References" },
       ],
     },
@@ -63,8 +63,8 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       icon: <TagsOutlined />,
       label: "Thể loại / Thương hiệu",
       children: [
-        { key: "categories", label: "Categories" },
-        { key: "brands", label: "Brands" },
+        { key: "categories", label: "Danh mục thể loại" },
+        { key: "brands", label: "Thương hiệu" },
       ],
     },
 
@@ -73,7 +73,7 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       icon: <BankOutlined />,
       label: "Nhà cung cấp",
       children: [
-        { key: "suppliers-list", label: "Suppliers" },
+        { key: "suppliers-list", label: "Nhà cung cấp" },
         { key: "supplier-products-manage", label: "Supplier - Products" },
       ],
     },
@@ -84,16 +84,16 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       label: "Tin tức / Blog",
       children: [
         { key: "news-list", label: "Danh sách bài viết" },
-        { key: "news-categories", label: "News Categories" },
+        { key: "news-categories", label: "Tin tức thể loại" },
       ],
     },
 
     {
       key: "reviews",
       icon: <ProfileOutlined />,
-      label: "Reviews / Bình luận",
+      label: "Đánh giá / Bình luận",
       children: [
-        { key: "reviews-list", label: "Reviews" },
+        { key: "reviews-list", label: "Đánh giá" },
         { key: "comments", label: "Quản lý bình luận" },
       ],
     },
@@ -105,8 +105,8 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       icon: <FundOutlined />,
       label: "Khuyến mãi",
       children: [
-        { key: "promotions", label: "Promotions" },
-        { key: "product-promotion", label: "ProductPromotion" },
+        { key: "promotions", label: "Khuyến mãi" },
+        { key: "product-promotion", label: "Sản phẩm khuyến mãi" },
       ],
     },
 
@@ -115,7 +115,7 @@ const AdminSidebar = ({ collapsed, selectedKey, setSelectedKey }) => {
       icon: <SettingOutlined />,
       label: "Hệ thống",
       children: [
-        { key: "system-settings", label: "System Settings" },
+        { key: "system-settings", label: "Hệ thống" },
         { key: "logs", label: "Logs / Diagnostic" },
       ],
     },

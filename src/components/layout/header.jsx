@@ -41,14 +41,13 @@ const Header = () => {
 
     const navLinks = [
         { label: "Home", path: "/" },
-        { label: "Product", path: "/product" },
-        { label: "News", path: "/news" },
+        { label: "Product", path: "/product-users" },
+        { label: "News", path: "/news-list-users" },
         { label: "About", path: "/about" },
     ];
 
     const userMenuItems = [
         { label: <Link to="/profile">Thông tin người dùng</Link>, key: 'profile' },
-        { label: <Link to="/orders">Lịch sử mua hàng</Link>, key: 'history' },
         { type: 'divider' },
         { label: <span onClick={handleLogout}>Logout</span>, key: 'logout' }
     ];
@@ -76,8 +75,10 @@ const Header = () => {
 
                     {/* CART */}
                     <div className="cart-icon">
-                        <ShoppingCartOutlined />
-                        <span className="cart-count">3</span>
+                        <Link to="/cart">
+                            <ShoppingCartOutlined style={{ fontSize: '20px' }} />
+                            <span className="cart-count">3</span>
+                        </Link>
                     </div>
 
                     {/* LOGIN / USER */}
